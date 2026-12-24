@@ -131,8 +131,8 @@ importers:
         specifier: ^3.0.4
         version: 3.0.4(typescript@5.9.3)(vue@3.5.43(typescript@5.9.3))
       sax-design-vue:
-        specifier: https://github.com/adoin/sax-design-vue/releases/download/v2.8.5/sax-design-vue-2.8.5.tgz
-        version: https://github.com/adoin/sax-design-vue/releases/download/v2.8.5/sax-design-vue-2.8.5.tgz(@vue/compiler-sfc@3.5.43)(pinia@3.0.4(typescript@5.9.3)(vue@3.5.43(typescript@5.9.3)))(rolldown@1.2.13)(vite@8.3.4(@types/node@24.19.2)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1))(vue@3.5.43(typescript@5.9.3))
+        specifier: 2.8.7
+        version: 2.8.7(@vue/compiler-sfc@3.5.43)(pinia@3.0.4(typescript@5.9.3)(vue@3.5.43(typescript@5.9.3)))(rolldown@1.2.13)(vite@8.3.4(@types/node@24.19.2)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1))(vue@3.5.43(typescript@5.9.3))
       sax-design-vue-iconify:
         specifier: 1.1.0
         version: 1.1.0(vite@8.3.4(@types/node@24.19.2)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1))
@@ -1573,9 +1573,8 @@ packages:
       vite:
         optional: true
 
-  sax-design-vue@https://github.com/adoin/sax-design-vue/releases/download/v2.8.5/sax-design-vue-2.8.5.tgz:
-    resolution: {integrity: sha512-le0ujTrIKeBr7CvFDh+B4AuvwnKZhjlum3oysraovCqZaOecM7HSV1ZOJLroIR9RJvFY3xtGQoNdj7PFeNE60A==, tarball: https://github.com/adoin/sax-design-vue/releases/download/v2.8.5/sax-design-vue-2.8.5.tgz}
-    version: 2.8.5
+  sax-design-vue@2.8.7:
+    resolution: {integrity: sha512-PNWpzVh93XJshC49J1/JCQUBHV1FAkDRtTYSq/TiHcVF8CffE9pfL/xuNDHcqXDV3jnZNfvkoxtIXXzmkIjweQ==}
     peerDependencies:
       vue: ^3.5.0
 
@@ -3214,7 +3213,7 @@ snapshots:
     optionalDependencies:
       vite: 8.3.4(@types/node@24.19.2)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1)
 
-  sax-design-vue@https://github.com/adoin/sax-design-vue/releases/download/v2.8.5/sax-design-vue-2.8.5.tgz(@vue/compiler-sfc@3.5.43)(pinia@3.0.4(typescript@5.9.3)(vue@3.5.43(typescript@5.9.3)))(rolldown@1.2.13)(vite@8.3.4(@types/node@24.19.2)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1))(vue@3.5.43(typescript@5.9.3)):
+  sax-design-vue@2.8.7(@vue/compiler-sfc@3.5.43)(pinia@3.0.4(typescript@5.9.3)(vue@3.5.43(typescript@5.9.3)))(rolldown@1.2.13)(vite@8.3.4(@types/node@24.19.2)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1))(vue@3.5.43(typescript@5.9.3)):
     dependencies:
       '@ctrl/tinycolor': 4.2.1
       '@types/lodash': 4.17.26

@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Pin Sax Design Vue to 2.8.7 from npm. Long selections now keep the first tag visible in Select, Cascader, DatePicker and TableSelect. Buttons use a leading spinner by default.
 - Persist the attached sidebar tools tray's visibility in global preferences: start collapsed on first use and restore the user's last choice.
 
 ## 0.1.8 — 2026-10-28
